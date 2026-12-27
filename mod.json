@@ -1,0 +1,13 @@
+{
+  "id": "dynamite_100",
+  "title": "Dynamite 100",
+  "description": "Carry up to 100 sticks instead of 3. Only changes how many your belt holds.",
+  "info": "Belt capacity   /   3 to 100",
+  "kind": "loader",
+  "version": "1.0.0",
+  "beta": false,
+  "workshop": "",
+  "warning": "Use the same version as your host.",
+  "repository": "dirttown-dynamite-100",
+  "sha256": "846881a13982fcc28bce21e6a56a634d53689ce55d5b94310d9d452f68ec77b9"
+}
